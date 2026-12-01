@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mohithgowdak&label=Profile%20views&color=2d3148&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=mohithgowdaktech&label=Profile%20views&color=2d3148&style=flat" alt="Profile views" />
 
 </div>
 
@@ -55,19 +55,19 @@ I enjoy projects at the intersection of **AI and web**—from **SignLearn** (rea
 - **What it does**: lightweight Python library that compresses noisy context (PDFs/web/docs) into a **token-budgeted**, high-signal prompt with **semantic pruning + entity preservation**.
 - **Why it matters**: improves answer quality while reducing spend (your README claims up to **~60%** cost reduction).
 - **Tech**: Python • prompt compression • RAG middleware
-- **Links**: Repo `https://github.com/mohithgowdak/ContextBuddy`
+- **Links**: Repo `https://github.com/mohithgowdaktech/ContextBuddy`
 
 ### 2) n8n Workflow Generator (MCP) — natural language → deployable automation
 - **What it does**: turns plain-English automation requests into **validated n8n workflow JSON**, with optional deployment via n8n REST API.
 - **Why it matters**: reduces workflow creation time and eliminates common config/validation errors.
 - **Tech**: Python • MCP • httpx • Pydantic • n8n REST API • Clean Architecture
-- **Links**: Repo `https://github.com/mohithgowdak/n8n-workflow-generator-mcp`
+- **Links**: Repo `https://github.com/mohithgowdaktech/n8n-workflow-generator-mcp`
 
 ### 3) MCP GitHub Project Manager — manage GitHub Projects via MCP
 - **What it does**: Python MCP server with **47+ tools** to manage **GitHub Projects v2**, issues, milestones, sprints, labels, comments, and custom fields via GitHub’s APIs.
 - **Why it matters**: lets AI agents + dev tools automate real project management workflows (roadmaps, sprint planning, metrics) instead of just code-gen.
 - **Tech**: Python • MCP • GitHub GraphQL • Pydantic • Clean Architecture
-- **Links**: Repo `https://github.com/mohithgowdak/git_proj_manger_mcp`
+- **Links**: Repo `https://github.com/mohithgowdaktech/git_proj_manger_mcp`
 
 ---
 
@@ -124,13 +124,13 @@ I enjoy projects at the intersection of **AI and web**—from **SignLearn** (rea
 <img
   height="160"
   alt="GitHub stats"
-  src="https://github-readme-stats.vercel.app/api?username=mohithgowdak&show_icons=true&hide_title=true&theme=tokyonight&rank_icon=github"
+  src="https://github-readme-stats.vercel.app/api?username=mohithgowdaktech&show_icons=true&hide_title=true&theme=tokyonight&rank_icon=github"
 />
 
 <img
   height="160"
   alt="GitHub streak"
-  src="https://github-readme-streak-stats.herokuapp.com/?user=mohithgowdak&theme=tokyonight"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=mohithgowdaktech&theme=tokyonight"
 />
 
 <br/>
@@ -138,7 +138,7 @@ I enjoy projects at the intersection of **AI and web**—from **SignLearn** (rea
 <img
   height="160"
   alt="Top languages"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohithgowdak&layout=compact&theme=tokyonight"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohithgowdaktech&layout=compact&theme=tokyonight"
 />
 
 </div>
